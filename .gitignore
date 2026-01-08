@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# Environments
+env/
+venv/
+.conda/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model artifacts
+models/
+catboost_info/
+
+# Large data (keep structure, not raw dumps)
+data/raw/*
+!data/raw/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
