@@ -1,3 +1,4 @@
 # important commands for running my model 
 # 1.conda activate cricket-predictor
 # 2.python -m uvicorn src.app:app
+# In anaconda prompt
